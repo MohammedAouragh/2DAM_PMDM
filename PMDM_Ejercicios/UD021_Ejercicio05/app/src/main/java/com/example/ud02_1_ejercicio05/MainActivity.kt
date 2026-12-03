@@ -34,8 +34,9 @@ class MainActivity : AppCompatActivity() {
         val txtMsjMolan = getString(R.string.txt_msjMolan)
         val txtMsjNoMolan = getString(R.string.txt_msjNoMolan)
 
-        val rdBotones : Array<RadioButton> =
-            arrayOf(rbtnFallout4, rbtnLeageOfLegends, rbtnFortnite, rbtnTeamFortress2)
+        val rdBotones : Array<RadioButton> = arrayOf(
+            rbtnFallout4, rbtnLeageOfLegends, rbtnFortnite, rbtnTeamFortress2
+        )
 
             for (rdb in rdBotones) {
                 rdb.setOnClickListener {
